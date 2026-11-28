@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20&height=180&section=header&text=Talha%20Sajid&fontSize=42&fontAlignY=35&desc=Python%20Developer%20%7C%20Discord%20%26%20Telegram%20Bots%20%7C%20Automation&descAlignY=60&descAlign=50" width="100%" alt="Header Banner" />
+  <img src="./assets/banner.jpg" width="100%" alt="Talha Sajid Header Banner" />
 </p>
 
 <!-- Animated Typing Subtitle -->
